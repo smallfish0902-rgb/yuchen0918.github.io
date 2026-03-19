@@ -1,0 +1,44 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f5f6fa;
+}
+
+.container {
+    max-width: 500px;
+    margin: 40px auto;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.profile {
+    text-align: center;
+}
+
+.profile img {
+    width: 120px;
+    border-radius: 50%;
+}
+
+.title {
+    color: gray;
+}
+
+/* 技能條 */
+.bar {
+    background: #eee;
+    height: 8px;
+    border-radius: 10px;
+}
+
+.bar div {
+    background: green;
+    height: 100%;
+    border-radius: 10px;
+}
